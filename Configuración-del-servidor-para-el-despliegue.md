@@ -27,7 +27,7 @@ Configuración de la Raspberry Pi para crear el servidor de autenticación y las
 - Sistema Operativo **Raspbian** instalado en la Raspberry.
 - Tarjeta **Micro SD** de mínimo 16 GB.
 - Dominio.
-
+![rasp](https://images-na.ssl-images-amazon.com/images/I/91zSu44%2B34L._SX355_.jpg)
 
 ## Configuración de de dependencias en Raspbian
 
