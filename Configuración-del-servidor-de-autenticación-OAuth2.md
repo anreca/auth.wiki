@@ -33,27 +33,17 @@ Sistema de autenticación de usuarios SSO unica para diferentes dominios a trav�
 - [Visual Studio Code](https://code.visualstudio.com/) o editor de código similar
 
 
-## Configuración de la aplicación
-
-# Configuración para test de la aplicación
-
-1) Descargarse el proyecto
-2) Situarse en la carpeta del proyecto
-3) Descargar los packages npm desde la terminal de linux
-```
-        $ sudo npm install
-```
-
-## Configuración de la aplicación
-
+# Configuración de la aplicación
 
 ## Configuración de la cuenta de correo para la recuperación de contraseñas
+
 1) Crear una aplicación en la api de la cuenta de correo a añadir.
 - Acceder a https://console.developers.google.com y en biblioteca habilitamos "Gmail API".
 - Crear credenciales de "IDs de cliente de OAuth 2.0" y en el campo "URIs de redirección autorizados" añadir "https://developers.google.com/oauthplayground".
 - Acceder a https://developers.google.com/oauthplayground y en el menú derecho seleccionar "Use your own OAuth2.0 credentials y añadir el "OAuth Client Id" y el "OAuth Client Secret".
 - En el menú izquierdo añadir "https://mail.google.com/" en el campo del step 1 y seleccionar autorize api.
 - Compiamos el accessToken y el refreshToken en la configuración del correo.
+
 2) Modificar el apartado support del fichero /config/config.js substituyendo los [campos] por los valores proporcionados por la aplicación de la api de la cuenta de correo.
 ```
 support: {
@@ -65,8 +55,7 @@ support: {
         'accessToken': '[token de acceso de la aplicación api del correo]', //ejemplo: 'j30925'23fñk'
         'redirectUri': '[uri de redirección de la aplicación api del correo]' //ejemplo: 'https://dev.google.com/oauth'
     },
-tutorial email aqui --> http://sahatyalkabov.com/how-to-implement-password-reset-in-nodejs/
-
+```
 
 ##  Configuración de las estrategias sociales en Passport
 
