@@ -59,7 +59,7 @@ Sistema de autenticación de usuarios SSO unica para diferentes dominios a trav�
  - /auth/oauth2/token
  - /clientsignup
 
-#Ejemplo
+# Ejemplo
 No está operativa las 24 horas al día, lo siento.
 
 - Aplicación Cliente de Prueba: (www.testdomain1.bid)
