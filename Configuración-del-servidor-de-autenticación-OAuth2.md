@@ -7,8 +7,8 @@ Sistema de autenticación de usuarios SSO unica para diferentes dominios a trav�
 ## Índice de contenidos
 
 - [Características](#características)
-- [Prerequisitos](#prerefquisitos)
-- [Configuracion del entorno de desarrollo](#configuración-del-entorno-de-desarrollo-en-linux)
+- [Prerequisitos](#prerequisitos)
+- [Configuracion de la aplicación](#configuración-de-la-aplicación)
 - [Estructura](#estructura)
 - [Packages](#packages)
 - [Soporte](#soporte)
@@ -33,18 +33,17 @@ Sistema de autenticación de usuarios SSO unica para diferentes dominios a trav�
 - [Visual Studio Code](https://code.visualstudio.com/) o editor de código similar
 
 
-## Configuración del entorno de desarrollo
+## Configuración de la aplicación
 
 # Configuración para test de la aplicación
 
 1) Descargarse el proyecto
-2) Situarse en la carpeta del proyecto /auth
-3) Descargar los packages npm
+2) Situarse en la carpeta del proyecto
+3) Descargar los packages npm desde la terminal de linux
 ```
         $ sudo npm install
 ```
-4)Configurar la cuenta de correo gmail soporte de recuperación de contraseñas:
-tutorial email aqui --> http://sahatyalkabov.com/how-to-implement-password-reset-in-nodejs/
+## Configuración de la aplicación
 
 - Acceder a https://console.developers.google.com y en biblioteca habilitamos "Gmail API".
 - Crear credenciales de "IDs de cliente de OAuth 2.0" y en el campo "URIs de redirección autorizados" añadir "https://developers.google.com/oauthplayground".
@@ -53,7 +52,20 @@ y añadir el "OAuth Client Id" y el "OAuth Client Secret".
 - En el menú izquierdo añadir "https://mail.google.com/" en el campo del step 1 y seleccionar autorize api.
 - Compiamos el accessToken y el refreshToken en la configuración del correo.
 
-
+## Configuración de la cuenta de correo para la recuperación de contraseñas
+1) Crear una aplicación en la api de la cuenta de correo a añadir.
+2) Modificar el apartado support del fichero /config/config.js substituyendo los [campos] por los valores proporcionados por la aplicación de la api de la cuenta de correo.
+```
+support: {
+        'user': '[correo electrónico]', //ejemplo: 'correo.soporte@soporte.com'
+        'pass': '[contraseña cuenta correo]', //ejemplo: 'abcalksjd'
+        'clientId': '[identificación de la aplicación api del correo]', //ejemplo: 'cli50235.apps.googleusercontent.com'
+        'clientSecret': '[contraseña de la aplicación api del correo]', //ejemplo: 'eiZDtY9gYQ-BlX08THPTMPoh9'
+        'refreshToken': '[token de refresco de la aplicación api del correo]', //ejemplo: 'ajhftioew039509qvz' 
+        'accessToken': '[token de acceso de la aplicación api del correo]', //ejemplo: 'j30925'23fñk'
+        'redirectUri': '[uri de redirección de la aplicación api del correo]' //ejemplo: 'https://dev.google.com/oauth'
+    },
+tutorial email aqui --> http://sahatyalkabov.com/how-to-implement-password-reset-in-nodejs/
 
 
 
