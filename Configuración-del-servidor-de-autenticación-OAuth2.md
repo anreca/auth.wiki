@@ -8,6 +8,8 @@ Sistema de autenticación de usuarios SSO unica para diferentes dominios a trav�
 
 - [Características](#características)
 - [Prerequisitos](#prerequisitos)
+- [Rutas](#rutas)
+- [Ejemplo](#ejemplo)
 - [Configuracion de la aplicación](#configuración-de-la-aplicación)
 - [Estructura](#estructura)
 - [Packages](#packages)
@@ -31,6 +33,38 @@ Sistema de autenticación de usuarios SSO unica para diferentes dominios a trav�
 - [Node.js ~v 8.10.0](http://nodejs.org)
 - [Nginx ~v 1.10.3](http://nodejs.org)
 - [Visual Studio Code](https://code.visualstudio.com/) o editor de código similar
+
+
+# Rutas
+
+ Rutas GET servidor de autenticación:
+ - /login
+ - /logout
+ - /account
+ - /signup
+ - /Facebook
+ - /forgot
+ - /auth/oauth2/authorize
+ - /api/userinfo
+ - /resourcesignup
+ - /api/protectedresources
+ - /api/clientinfo
+ - /clientsignup
+
+ Rutas POST servidor de autenticación:
+ - /login
+ - /signup
+ - /forgot
+ - /auth/oauth2/authorize/decision
+ - /auth/oauth2/token
+ - /clientsignup
+
+#Ejemplo
+No está operativa las 24 horas al día, lo siento.
+
+- Aplicación Cliente de Prueba: (www.testdomain1.bid)
+- Aplicación Servidor de Autenticación: (www.ssoauthentication.bid)
+
 
 
 # Configuración de la aplicación
