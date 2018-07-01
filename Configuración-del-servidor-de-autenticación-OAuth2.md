@@ -43,6 +43,7 @@ Sistema de autenticación de usuarios SSO unica para diferentes dominios a trav�
 ```
         $ sudo npm install
 ```
+
 ## Configuración de la aplicación
 
 
@@ -67,33 +68,9 @@ support: {
 tutorial email aqui --> http://sahatyalkabov.com/how-to-implement-password-reset-in-nodejs/
 
 
-
-
-5) Ejecutar la instancia de la base de datos
-```
-        $ mongod
-```
-6) Ejecutar el programa
-```
-        $ sudo node server
-```
-
-
-
-
-
 ##  Configuración de las estrategias sociales en Passport
 
-
-
-## Creación de las aplicaciones
-Antes de usar las estrategias sociales del package PassportJS para identificarte a través de Facebook y Google debes registrar una aplicación en dichas redes sociales. Si todavía no lo has hecho, las nuevas aplicaciones pueden ser creadas en los paneles de [Facebook for Developers](https://developers.facebook.com/) y  [Google Developers](https://developers.google.com/). Tus aplicaciones te proporcionarán una id de cliente (Client id) y un secreto (client secret).
-
-
-# Configuración de las estratégias
-
-Las estrategias de autenticación de usuarios de Facebook(passport-facebook) y Google(passport-google-oauth) utilizan tokens OAuth2.0.
-A parte también utilizan los datos que tus aplicaciones te proporcionarán:
+Antes de usar las estrategias sociales del package PassportJS para identificarte a través de Facebook y Google debes registrar una aplicación en dichas redes sociales. Si todavía no lo has hecho, las nuevas aplicaciones pueden ser creadas en los paneles de [Facebook for Developers](https://developers.facebook.com/) y  [Google Developers](https://developers.google.com/). Tus aplicaciones te proporcionarán una id de cliente (Client id) y un secreto (client secret). Te proporcionarán:
 
 <ul>
 <li>Una id de cliente (clientID)</li>
@@ -101,34 +78,22 @@ A parte también utilizan los datos que tus aplicaciones te proporcionarán:
 <li>Una ruta callback que recive el token de acceso (callbackURL).</li>
 </ul>
 
-10) Se deben substituir los parámetros correspondientes en el fichero de configuración condif.js situado en /config/.
+10) Se deben substituir los parámetros correspondientes en el fichero de configuración config.js situado en /config/.
 
 ```
-var ids = {
     'facebook': {
         'clientID': 'write here your facebook application client id',
         'clientSecret': 'write here your facebook application client secret',
-        //modificar localhost por el dominio
         'callbackURL': 'write here your facebook application callback url'
     },
     'google':{
             'clientID': 'write here your google application client id',
 	    'clientSecret': 'write here your google application client secret',
 	    'callbackURL': 'write here your google application callback url'
-    },
-    'server':{
-        'port': write a valid port
-    },
-    'db':{
-        'url' : 'write here the url to access to the database',
-	    'secret': 'write here a password for your session'
-    },
-    'email':{
-        'user': 'escriba su correo ',
-        'pass': 'escriba su contraseña de correo'
     }
 };
 ```
+
 
 11)Iniciar servidor Nginx
 ```
