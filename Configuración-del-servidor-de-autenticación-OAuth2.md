@@ -80,23 +80,46 @@ Antes de usar las estrategias sociales del package PassportJS para identificarte
 	    'clientSecret': 'write here your google application client secret',
 	    'callbackURL': 'write here your google application callback url'
     }
-};
 ```
 
+##  Añadir la base de datos
 
-11)Iniciar servidor Nginx
+1) Crear una base de datos en Mlab o en local
+
+2) Añadir la url de la base de datos en el apartado db del fichero config.js localizado en /config.
 ```
-        systemctl service start nginx
-```
-12) Arrancar la aplicación con forever y comprovar de que se está ejecutando
-
-```
-        forever node server.js
+    db: {
+        'url': '[url de la base de datos]' //ejemplo :'mongodb://[nombreusuario]:[contraseña]@ds1236.mlab.com:3925/db'
+    },
 ```
 
-# Configuración
+##  Modificar el puerto en el que se ejecuta la aplicación 
 
+1) Añadir el puerto en el apartado port del fichero config.js localizado en /config.
+```
+    port: {
+        'number': '[numero]' //ejemplo: '4865',
+    },
+```
 
+##  Test de la aplicación 
+
+1) Descargarse el proyecto y situarse en la carpeta del proyecto
+2) Descargar los packages npm
+```
+        $ sudo npm install
+```
+
+3) Iniciar servidor Nginx
+```
+        $ systemctl service start nginx
+```
+
+4) Iniciar la aplicación
+
+```
+        $ sudo node app.js
+```
 
 # Estructura
 
@@ -153,11 +176,6 @@ Antes de usar las estrategias sociales del package PassportJS para identificarte
 | chai                            | BDD/TDD assertion library.                                            |
 | supertest                       | HTTP assertion library.                                               |
 
-
-# Soporte
-
-
-Existe una wiki disponible del proyecto en:[wiki](https://gitlab.iiia.csic.es/education-tfgs/auth/wikis/home).
 
 # Licencia
 
